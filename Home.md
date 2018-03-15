@@ -1,6 +1,6 @@
 See the [Readme](https://github.com/vletroye/sspks/blob/master/README.md) file.
 
-On the screenshot here under you can see an illustration of the following 'logo':
+On the screenshot here under you can see an illustration of the following 'logo', available with my theme 'Beatificabytes':
 - An **opened lock**  displayed on the icon of an unsigned packages. Clicking on that lock will sign the package if sspks was installed with my own SPK (MODS_SSPKS)
 - **A camera** displayed on the icon of a package having snapshots. Clicking on that camera will display the snapshots.
 

@@ -8,3 +8,14 @@ On the screenshot here under you can see an illustration of the following 'logo'
 
 ![](https://github.com/vletroye/SynoPackages/blob/master/MODS%20Simple%20SPK%20Server/screen_2.png)
 
+
+NB: You need some of the following modules loaded in the PHP Profile used by nginx on your Synology (I don't remember which ones :D).
+* curl
+* gd
+* mysqli
+* openssl
+* pdo_mysql
+* phar
+* sockets
+* sysvmsg
+* xmlrpc
